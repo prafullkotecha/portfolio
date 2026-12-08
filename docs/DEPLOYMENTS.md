@@ -27,7 +27,7 @@ Canonical record of the portfolio's live deployments. Last verified: **2026-11-2
 |---|---|---|---|
 | 340B Claims Adjudicator | Healthcare | GitHub Pages | <https://prafullkotecha.github.io/b-claim-alchemy/> |
 | AI Temp Recruiter | AI | GitHub Pages | <https://prafullkotecha.github.io/ai-temp-recruiter/> |
-| aislewise (private demo, sign-in) | IoT | Azure Container Apps | <https://ca-aislewise-core.proudglacier-51df53ce.eastus2.azurecontainerapps.io> |
+| aislewise (private demo, sign-in) | IoT | Google Cloud Run | <https://aislewise.direkshan.digital> |
 | Beats by Pooja | Entertainment | Cloudflare Pages (custom domain) | <https://beatsbypooja.com> |
 | Blooming Horizons | Community | GitHub Pages | <https://prafullkotecha.github.io/bloominghorizons-site/> |
 | City Events | Community | Vercel | <https://city-events-three.vercel.app> |
@@ -66,7 +66,7 @@ City Events, DJ Set Planner, and Job Aggregator are private repositories with pu
 
 The Guest Experience App, three of the agent-framework courses (Microsoft Agent Framework, Strands Agents and Google ADK), RoamReel and the Proactive Co-Creator remix are private and source-only on the portfolio. Those courses' capstones run privately in their own clouds behind sign-ins and are not linked.
 
-aislewise, Field Dispatch on Vercel eve, Field Service Pro and Therapy Clinic link to their private demos. Field Dispatch's landing page opens for anyone, but only the owner's Google account can sign in. aislewise's demo on Azure Container Apps goes straight to a Microsoft sign-in, Field Service Pro's opens on its own sign-in page, and Therapy Clinic's landing page opens for anyone but the app needs a sign-in. All four cards say so. The WebAI 2026 Badge is badge firmware, flashed onto the device by hand, so it has nothing to host.
+aislewise, Field Dispatch on Vercel eve, Field Service Pro and Therapy Clinic link to their private demos. Field Dispatch's landing page opens for anyone, but only the owner's Google account can sign in. aislewise's demo on Google Cloud Run goes straight to a Microsoft sign-in, Field Service Pro's opens on its own sign-in page, and Therapy Clinic's landing page opens for anyone but the app needs a sign-in. All four cards say so. The WebAI 2026 Badge is badge firmware, flashed onto the device by hand, so it has nothing to host.
 
 ## How GitHub Pages deployment works
 
